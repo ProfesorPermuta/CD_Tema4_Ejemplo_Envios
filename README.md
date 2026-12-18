@@ -19,7 +19,7 @@ classDiagram
 
 Cualquier otro peso lanza `IllegalArgumentException`. Los pesos se indican con dos decimales como máximo.
 
-## Qué se pide:
+## Qué se pide
 
 1. **Diseña** las pruebas por escrito con la plantilla: casos normales, valores límite y casos de error.
 2. **Programa** la clase y sus tests con JUnit 5, siguiendo el formato AAA.
